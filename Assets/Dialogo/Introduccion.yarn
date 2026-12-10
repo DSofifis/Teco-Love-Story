@@ -50,8 +50,8 @@ position: 4,-1227
 
 ---
 <<set_bg_visible ControladordeEscenas false>>
-<<set_bg ControladordeEscenas "Cuarto">>
-<<play_music ControladorDeAudio "unlocking_the_moonMP3">>
+<<set_bg ControladordeEscenas "CuartoTN">>
+<<play_music ControladorDeAudio "Musica-Sueno">>
 <<set_sprite_visible ControladordeSprites false>>
 Recuerdo mi primer crush.
 Era el segundo año de la secundaria, un lunes de honores.
@@ -63,8 +63,8 @@ Estaba devastada, mi primer romance no tuvo ni tiempo de formarse y esa no fue l
 Desde ese momento cada que me gustaba alguien y lo admitía en voz alta, o conseguían novia, ya tenían una o simplemente bateaban para el otro lado.
 Nunca tuve mi romance escolar, jamás fui de manita sudada con nadie y ahora que ya casi acabo la universidad, dudo mucho que mi romance universitario llegue.
 Pero bueno, supongo que eso ya no importa…
-<<stop_music ControladorDeAudio "unlocking_the_moonMP3">>
-<<play_sfx ControladorDeAudio "emo_flashback_transition_01">>
+<<stop_music ControladorDeAudio "Musica-Sueno">>
+<<play_sfx ControladorDeAudio "Transición">>
 <<wait 2>>
 <<jump IntroduccionTN>>
 ===
@@ -73,36 +73,31 @@ title: IntroduccionTN
 position: 0,-1054
 ---
 <<set_bg_visible ControladordeEscenas true>>
-<<set_bg ControladordeEscenas "Cuarto">>
-<<play_sfx ControladorDeAudio "ES_Alarms, Clock, Digital, Beeping, Long - Epidemic Sound">>
+<<set_bg ControladordeEscenas "CuartoTN">>
+<<play_sfx ControladorDeAudio "DespertadorDigital">>
 <<wait 3>>
-<<stop_sfx ControladorDeAudio "ES_Alarms, Clock, Digital, Beeping, Long - Epidemic Sound">>
-<<play_music ControladorDeAudio "ES_Sunflowers - Megan Wofford">>
+<<play_music ControladorDeAudio "Musica-Normal">>
 
 Me termino de despertar con mucho trabajo. Ruedo a mi costado para poder apagar la última de las 15 alarmas que yo misma programé.
-<<play_sfx ControladorDeAudio "ES_Rain, Water, Getting Heavier, Heavy Drips Into Deep Water Close By - Epidemic Sound">>
+<<play_sfx ControladorDeAudio "Lluvia">>
 Miro por la ventana, está lloviendo demasiado como para ser inicios de Agosto.
-<<stop_sfx ControladorDeAudio "ES_Rain, Water, Getting Heavier, Heavy Drips Into Deep Water Close By - Epidemic Sound">>
-<<play_sfx ControladorDeAudio "char_tn_gasp_01">>
+<<play_sfx ControladorDeAudio "TN_Gasp">>
 {$tn}:   ¡Pero mira la hora! ¡Si tengo una falta más en la materia me iré a extraordinarios!
-<<play_sfx ControladorDeAudio "ES_Human, Misc, Hygiene, Tooth Brush, Teeth Brushing, Manual - Epidemic Sound">>
+<<play_sfx ControladorDeAudio "CepillarDientes">>
 Salto de mi cama y me apresuro a iniciar mi rutina matutina\: cepillarme los dientes, desayunar y por último, poner en orden mi apariencia.
-<<stop_sfx ControladorDeAudio "ES_Human, Misc, Hygiene, Tooth Brush, Teeth Brushing, Manual - Epidemic Sound">>
-Asterisco minijuego de personalizar personaje asterisco
-
+//Minijuego de Personalización del Personaje
 <<jump YendoEnCocheAUni>>
 ===
 
 title: YendoEnCocheAUni
 position: -1,-870
 ---
-<<set_bg ControladordeEscenas "Casa">>
-<<play_sfx ControladorDeAudio "ES_Vehicles, Jalopy, Start Engine, Fail, Exterior - Epidemic Sound">>
+<<set_bg ControladordeEscenas "CasaTNFuera">>
+<<play_sfx ControladorDeAudio "MotorEncendido">>
 <<wait 1.5>>
 Sin importarme la lluvia, subo a mi coche y manejo a toda velocidad, teniendo la esperanza de poder llegar en 5 minutos a la universidad si me apuraba lo suficiente.
 {$tn}:¡Dios, por favor, por favor! ¡Prometo que si esta vez llego a tiempo, seré más puntual!, ¡ya no llegaré tarde, en serio!
-
-Asterisco minijuego de estacionar el coche asterisco
+//Minijuego de Estacionar Coche
 <<jump LlegandoAUni>>
 ===
 
@@ -111,19 +106,20 @@ position: 1,-688
 ---
 <<set_bg ControladordeEscenas "Estacionamiento1">>
 Ya sea por azares del destino o por rezar tanto, logro llegar a tiempo. Un nuevo récord.
-<<play_sfx ControladorDeAudio "foley_running_hallway_01">>
+<<play_sfx ControladorDeAudio "PasilloCorrer">>
 Salgo disparada al salón, con mis cosas en mano y la disposición de una atleta profesional detrás del oro para su país, algo sorprendente para alguien que no corre para nada.
-<<set_bg ControladordeEscenas "EntradaEdificio2">>
-<<play_sfx ControladorDeAudio "char_tn_panting_01">>
+<<set_bg ControladordeEscenas "EdificioAFuera">>
+<<play_sfx ControladorDeAudio "TN_Jadeando">>
 {$tn}: Uff… Uf… ¡Casi… Ya casi llego…!
 Es como sentir a Odiseo llegar a Ítaca, tan, tan cerca.
 
-<<set_bg ControladordeEscenas "Escaleras1">>
+<<set_bg ControladordeEscenas "EscaleraBase">>
 Mi capacidad pulmonar no estaba acostumbrada a semejante cardio, pero todo por no irme a extra.
 (Última vez que hago esto, ¡en serio! A partir de hoy me renovaré, seré alguien punt-)
+<<play_sfx ControladorDeAudio "Caida">>
 <<wait 2.5>>
 
-<<play_sfx ControladorDeAudio "char_tn_injury_01">>
+<<play_sfx ControladorDeAudio "TN_Lastimada">>
 De repente, subiendo las escaleras, me tropiezo con una pared de ladrillos.
 Bueno, no realmente, pero así se sintió.
 Caigo al suelo, volteo hacia arriba y me topo con algo que no esperaba.
@@ -135,21 +131,20 @@ position: 3,-488
 ---
 <<anim_trigger ControladordeSprites "normal">>
 <<set_cutscene_visible ControladordeEscenas true>>
-<<set_cutscene ControladordeEscenas "MeetCueAzrael">>
-<<play_sfx ControladorDeAudio "emo_azrael_angelic_choir_01">>
+<<set_cutscene ControladordeEscenas "Desbloqueable_AzraelCap1">>
+<<play_sfx ControladorDeAudio "CoroAngelical">>
 
 {$tn}: (¡Pero qué guapo…!)
-<<play_sfx ControladorDeAudio "char_tn_coquettish_01">>
+<<play_sfx ControladorDeAudio "TN_GaspSuave">>
 
 Un estudiante de medicina me veía desde las escaleras.
-<<play_sfx ControladorDeAudio "char_azrael_sigh_01">>
-<<stop_sfx ControladorDeAudio "char_tn_coquettish_01">>
+<<play_sfx ControladorDeAudio "Azrael_Molesto">>
 ???: Perdón, no te vi, fíjate por donde vas.
-<<stop_sfx ControladorDeAudio "emo_azrael_angelic_choir_01">>
-<<play_sfx ControladorDeAudio "char_tn_what_01">>
+<<stop_sfx ControladorDeAudio "CoroAngelical">>
+<<play_sfx ControladorDeAudio "TN_Sorprendida">>
 {$tn}: (Ugh… tenía que abrir la boca… Neta, ¿cómo alguien tan guapo puede ser tan sangrón? Qué desperdicio de cara).
 
-<<set_bg ControladordeEscenas "Escaleras3">>
+<<set_bg ControladordeEscenas "EscaleraDesdeAbajo">>
 <<set_cutscene_visible ControladordeEscenas false>>
 <<set_sprite ControladordeSprites ANormal>>
 
@@ -169,32 +164,30 @@ Un estudiante de medicina me veía desde las escaleras.
 title: Azrael_LeSigoContestando
 position: -296,-260
 ---
-<<play_sfx ControladorDeAudio "char_sofi_humph_01">>
+<<play_sfx ControladorDeAudio "TN_ConfundidaSorprendida">>
 {$tn}: Perdón, pero tú eres el que debería de fijarse por dónde va.
 Siento cómo me ardían las mejillas de la indignación. Frunzo el ceño.
 
 ???: Sí, bueno, ya me disculpé; ¿Por qué no mejor vas a que te revisen en la enfermería? Parece que tu cara va a explotar.
-<<play_sfx ControladorDeAudio "char_tn_doubt_01">>
+<<play_sfx ControladorDeAudio "TN_Sorprendida">>
 {$tn}: (¡Esto es el colmo!)
 {$tn}: Bueno, ¿y a ti qué te importa lo que le pasa a mi cara?
 ???: No lo dije en mal plan, pero tu cara está rojisima… Además, tú eras la que iba corriendo por ahí sin importarle a quién arrollaras.
 {$tn}: Síii, ¡porque estoy llegando tarde!… por cierto, ¡Gracias!, por tu culpa ya me iré a extraordinario 
-<<play_sfx ControladorDeAudio "char_azrael_anger_01">>
+<<play_sfx ControladorDeAudio "Azrael_MolestoGrunido">>
 <<set_sprite ControladordeSprites AMolesto>>
 ???: ¡¿POR MI CULPA?! Si la que no administró su tiempo fuiste tú, yo iba bajando por MI LADO, hasta que TÚ te estrellaste contra MÍ.
 
-<<play_sfx ControladorDeAudio "char_tn_attack_01">>
+<<play_sfx ControladorDeAudio "TN_Suspiro">>
 {$tn}: (¡AAAY YA ME TIENE HARTA!)
-<<stop_sfx ControladorDeAudio "char_tn_attack_01">>
 
 El muchacho me aproxima su mano, claramente de mala gana, para que me pueda levantar. Un gesto un poco inusual para alguien que se está peleando con otra persona, pero bueno, la caballerosidad ante todo, supongo. Aún así, no pienso tomarla.
 {$tn}: (No puedo aceptar su mano, porque eso significaría que tiene razón, y aunque sí la tiene, no voy a perder y menos contra un paracetamolito).
 {$tn}: Pelear contigo no tiene sentido.
 Sin la ayuda de nadie me levanto del piso, siguiendo la marcha hacia mi salón
 <<set_sprite ControladordeSprites AFeliz>>
-<<play_sfx ControladorDeAudio "char_azrael_mocking_laugh_01">>
+<<play_sfx ControladorDeAudio "Azrael_RisaBurlona">>
 ???: Bye amiguita, para la próxima llega más temprano.
-<<stop_sfx ControladorDeAudio "char_azrael_mocking_laugh_01">>
 <<anim_trigger ControladordeSprites "seDesaparece">>
 El chico termina de bajar las escaleras y desaparece de mi vista al voltear la esquina.
 <<set_sprite_visible ControladordeSprites false>>
@@ -209,9 +202,8 @@ position: 4,-265
 {$tn}: Neta qué sangrón es, es un hígado, no lo tolero.
 Ajá sí, bueno, sí fue mi culpa, no pienso ponerme a pelear contigo y menos si voy tarde a mi clase.
 <<set_sprite ControladordeSprites AFeliz>>
-<<play_sfx ControladorDeAudio "char_azrael_thoughtful_mmm_011">>
+<<play_sfx ControladorDeAudio "Azrael_Pensativo">>
 ???: En algo estamos de acuerdo, que todo esto es tu culpa.
-<<stop_sfx ControladorDeAudio "char_azrael_thoughtful_mmm_011">>
 {$tn}: (¡Esto tiene que ser una broma!)
 El muchacho me acerca su mano para que me levante. Y aunque por un momento lo considero, al final decido no aceptarla.
 (¡No pienso caer! Una cara bonita no le quita lo grosero.)
@@ -222,6 +214,7 @@ Sin la ayuda de nadie me levanto del piso, siguiendo la marcha hacia mi salón.
 El chico termina de bajar las escaleras y desaparece de mi vista al voltear la esquina.
 <<set_sprite_visible ControladordeSprites false>>
 <<anim_trigger ControladordeSprites "fueraFoco">>
+<<play_sfx ControladorDeAudio "TN_Suspiro">>
 {$tn}: (¡Debes salvar la materia, debes salvar la materia! ¡No tienes tiempo para seguir peleándote con él!)
 <<jump EntrarAlSalon>>
 ===
@@ -230,23 +223,23 @@ title: Azrael_MeHagoLaLastimada
 color: ffd6f6
 position: 319,-271
 ---
+//EFECTO POSITIVO
 {$tn}: (¡A ver si así se te quita lo engreído!)
 Invocando a mi actriz de telenovela interior, muevo mi tobillo como si me lo hubiese doblado y hago una mueca de dolor.
-<<play_sfx ControladorDeAudio "char_tn_fake_cry_01">>
+<<play_sfx ControladorDeAudio "TN_LlantoFalso">>
 {$tn}: ¡Mi tobillo! ¡Me duele muuuchooo! ¡Por tu culpa me lastimé!
 
 Me hago bolita en el piso y por si fuese poco, comienzo a sollozar. Una actuación digna de un Oscar, aunque lo diga yo.
 <<set_sprite ControladordeSprites ANormal>>
 ???: ¿¡POR MI CULPA!?, la que iba a toda velocidad eras tú, pero a ver, muéstrame tu tobillo.
 {$tn}: (¡Pobre tonto!)
-<<stop_sfx ControladorDeAudio "char_tn_fake_cry_01">>
+<<stop_sfx ControladorDeAudio "TN_LlantoFalso">>
 Cuando estoy segura de que lo tengo lo suficientemente cerca y lo suficientemente vulnerable, jalo su brazo con todas mis fuerzas y este cae, de pompas, al suelo junto a mí.
-<<play_sfx ControladorDeAudio "foley_body_fall_01">>
+<<play_sfx ControladorDeAudio "FalloComedia">>
+<<play_sfx ControladorDeAudio "Caida">>
 <<anim_trigger ControladordeSprites "seCae">>
 <<set_sprite ControladordeSprites AMolesto>>
 Sin perder el tiempo, me levanto lo más rápido que puedo, alejándome de él para que la oportunidad de querer vengarse no estuviese a su alcance.
-<<stop_sfx ControladorDeAudio "foley_body_fall_01">>
-    //Ilustración: Sprite enojado de Azrael
 ???: ¡Pero qué te pasa! ¿Acaso tienes 5 años?
 Desde arriba de las escaleras, le saco la lengua de manera burlona.
 {$tn}: Para que no andes de grosero con las personas, adiósss.
@@ -262,11 +255,10 @@ La risa que se me escapaba de la boca se disipa tan pronto y como recuerdo que l
 title: EntrarAlSalon
 position: 3,-23
 ---
-<<set_bg ControladordeEscenas "Salon1">>
+<<set_bg ControladordeEscenas "Aula">>
 Los milagros existen, porque a pesar de todo, logro llegar con 5 minutos antes de la hora límite.
-<<play_sfx ControladorDeAudio "foley_door_open_close_01">>
+<<play_sfx ControladorDeAudio "AbrirPuerta">>
 Con mucha cautela, abro la puerta y me asomo, descubriendo que la miss todavía estaba en el pase de lista, y de pura suerte aún no pasa mi nombre.
-<<stop_sfx ControladorDeAudio "foley_door_open_close_01">>
 -> Pido permiso para pasar
     {$tn}: Buenas tardes miss, ¿Puedo entrar al salón?
     Maestra: Buenas tardes {$tn}, claro que sí, pasa a tu lugar.
@@ -282,9 +274,8 @@ Con mucha cautela, abro la puerta y me asomo, descubriendo que la miss todavía 
     Maestra: Espero que así sea. Bueno, comencemos la clase.
 -> Paso a escondidas
     Acechando como un león, espero el momento perfecto para poder entrar al salón sin ser notada. Tan pronto y la Maestra se voltea, abro la puerta con absoluto sigilo y paso rápido a mi lugar. Un plan infalible, si no fuese por la mochila en el piso con la que me tropiezo.
-    <<play_sfx ControladorDeAudio "foley_body_fall_01">>
+    <<play_sfx ControladorDeAudio "Caida">>
     El salón, y quizás hasta toda la universidad, escucha el golpe que me di al caer. Me voltearon todos a ver, incluyendo la Maestra. Qué vergüenza…
-    <<stop_sfx ControladorDeAudio "foley_body_fall_01">>
     {$tn}: (Esto tiene que ser una broma, es la segunda caída del día y no han pasado ni dos minutos.)
     Con mi dignidad hecha pedazos, me levanto como puedo, volteando a ver a la Maestra. Aparentaba una expresión seria, pero noto que se estaba aguantando la risa.
     Maestra: {$tn}, la próxima vez considera pedir permiso al pasar, no sirve de nada esconderse si ya había notado que no estabas.
@@ -297,6 +288,7 @@ title: EquipoConMarcos
 position: 3,260
 ---
 <<wait 3>>
+<<set_bg ControladordeEscenas "AulaRincon">>
 {$tn}: (Esta clase nunca se va a acabar… Aunque bueno, no me quejo, podría estar peor.)
 …
 {$tn}: (Qué pesado el muchacho de hace rato…)
@@ -312,7 +304,7 @@ position: 3,260
     {$tn}: (Bueno, eso le pasa por ser un engreído.)
     {$tn}: (Aunque lo vuelva a ver, haré como que nunca lo había visto.)
 Maestra: {$tn}, tu pareja será Marcos para el trabajo de la próxima semana.
-<<play_sfx ControladorDeAudio  char_tn_what_01>>
+<<play_sfx ControladorDeAudio "TN_ConfundidaSorprendida">>
 {$tn}: ¿¿¿AH??? ¡¿CÓMO ASÍ?!
 Mis pensamientos se ven interrumpidos por mi peor enemigo\: Los trabajos en equipo.
 Maestra: El trabajo en parejas señorita, el que estaba explicando, pero usted al parecer tiene cosas más interesantes que estar prestando atención a mi clase.
@@ -340,16 +332,15 @@ title: Marcos_TnVaConMarcos
 color: fec8c8
 position: -247,514
 ---
+//EFECTO POSITIVO
 <<anim_trigger ControladordeSprites "normal">>
 <<set_cutscene_visible ControladordeEscenas true>>
-<<set_cutscene ControladordeEscenas "MarcosOpcionCorrecta">>
+<<set_cutscene ControladordeEscenas "Desbloqueable_MarcosCap1">>
 Decidida voy a donde está Marcos, que al parecer está muy metido en lo que está haciendo, porque por más que le hablo no me hace caso.
-<<play_sfx ControladorDeAudio "foley_shoulder_tap_01">>
-<<play_sfx ControladorDeAudio "char_marcos_surprised_01">>
+<<play_sfx ControladorDeAudio "TocarHombro">>
 Toco su hombro y él da un respingo. Lo he espantado por accidente, y ahora está pálido y con los ojos tan abiertos que parece que se le van a salir.
-<<stop_sfx ControladorDeAudio "foley_shoulder_tap_01">>
-<<stop_sfx ControladorDeAudio "char_marcos_surprised_01">>
-Oye, todo bien, solo soy yo, no soy un fantasma.
+<<play_sfx ControladorDeAudio "Marcos_Aturdido">>
+{$tn}: Oye, todo bien, solo soy yo, no soy un fantasma.
 <<set_cutscene_visible ControladordeEscenas false>>
 <<set_sprite ControladordeSprites MNormal>>
 <<set_sprite_visible ControladordeSprites true>>
@@ -357,11 +348,11 @@ Marcos: discúlpame, es que… yo solo… perdón.
 {$tn}: (Qué tipo más raro, trataré de hablarle lo menos posible)
 {$tn}: ¿Podrías pasarme tu número de celular?
 <<set_sprite ControladordeSprites MNervioso>>
+<<play_sfx ControladorDeAudio "Marcos_Sorprendido">>
 Marcos: ¡¿Mi número?!
 {$tn}: Sí Marcos, vamos a trabajar juntos y por telepatía no creo que nos podamos comunicar, JAJAJAJA.
 <<set_sprite ControladordeSprites MApenado>>
-<<play_sfx ControladorDeAudio "char_marcos_unhappy_01">>
-Creo que esa broma no le gustó a Marcos, porque se ha quedado muy serio
+Creo que esa broma no le gustó a Marcos, porque se ha quedado muy serio.
 {$tn}: A ver, anota el mío mejor y me mandas mensaje, xxx xxx xxxx.
 Marcos: Listo, prometo mandarte un mensaje.
 {$tn}: Sí, está bien, bye.
@@ -382,21 +373,20 @@ position: -8,514
 
 {$tn}: (Mejor espero a que él me hable, total, aún tengo que guardar mis cosas)
 {$tn}: (Tengo mucha hambre, creo que me voy a comprar un gansito en la hora libre.)
-<<play_sfx ControladorDeAudio "foley_shoulder_tap_01">>
+<<play_sfx ControladorDeAudio "TocarHombro">>
 Alguien me ha tocado el hombro, aunque no hay que ser muy inteligente para saber quién es; volteo a ver y... ¡NO ES Marcos!
-<<stop_sfx ControladorDeAudio "foley_shoulder_tap_01">>
     //Ilustración: Sprite de Paula
 Es mi amiga Paula, que se me acerca para saludarme.
 Paula: Hola {$tn}, ¿por qué llegaste tarde otra vez? No me digas que te desvelaste viendo otro kdrama.
 {$tn}: Paula por el amor de Dios, obvio que no. Estaba viendo todas las pelis de Crepúsculo.
-<<play_sfx ControladorDeAudio "char_paula_giggle_01">>
+<<play_sfx ControladorDeAudio "Paula_Risita">>
     //Ilustración: Sprite de Paula riendo
 Paula: Eres un caso perdido, un día de estos te vas a ir directito a extraordinario y ahí no te va a salvar Edward.
 {$tn}: Ya sé, prometo que tendré mejores hábitos, llegaré temprano y no me desvelaré viendo ni kdramas ni películas.
     //Ilustración: Sprite normal de Paula
 Paula: Pues eso espero, porque ya nos vamos a graduar y tener una mala calificación no es opción.
 {$tn}: Lo sé, daré lo mejor de mí.
-<<play_sfx ControladorDeAudio "char_paula_laugh_01">>
+<<play_sfx ControladorDeAudio "Paula_Risa">>
     //Ilustración: Sprite de Paula riendo
 Paula: ¡Eso quería escuchar!, bueno me voy {$tn}, porque voy a ver a mi novio antes de ir a clases, chaoo.
 	//Sprite de Paula se va
@@ -412,11 +402,14 @@ Marcos: {$tn}, hola, solo es para ponernos de acuerdo con nuestro trabajo.
 En ningún momento me voltea a ver
 {$tn}: Sí claro, ¿quieres que te pase mi número de celular?
 <<set_sprite ControladordeSprites MApenado>>
+<<play_sfx ControladorDeAudio "Marcos_Penoso">>
 Marcos: Síii… porfa, si no es mucha molestia.
 {$tn}: Obvio que no es molestia, somos pareja
 <<set_sprite ControladordeSprites MNervioso>>
+<<play_sfx ControladorDeAudio "Marcos_Sorprendido">>
 Marcos: ¡¿Pareja?!
 {$tn}: Sí Marcos, pareja de equipo no de novios… mejor anota mi número.
+<<play_sfx ControladorDeAudio "TN_Suspiro">>
 {$tn}: (¿Y a este qué le pasa?, neta que esta primera impresión es muy rara)
 <<set_sprite ControladordeSprites MApenado>>
 Marcos: Disculpa, no te quería molestar
@@ -435,16 +428,16 @@ title: Marcos_Ignorar
 color: red
 position: 239,512
 ---
-
+//EFECTO NEGATIVO
 {$tn}: (Mejor me voy del salón, total, si él quiere trabajar conmigo me hablará y si no, pues lo hago sola.)
-<<play_sfx ControladorDeAudio "foley_handshake_01">>
+<<play_sfx ControladorDeAudio "TomarMuneca">>
 <<set_sprite_visible ControladordeSprites true>>
 <<anim_trigger ControladordeSprites "entraDerecha">>
 <<set_sprite ControladordeSprites MApenado>>
 Cuando estoy a punto de cruzar la puerta siento cómo alguien me agarra la mano, volteo y es Marcos el que me ha sujetado.
 
 Al parecer no me libre tan fácil del trabajo en equipo.
-<<play_sfx ControladorDeAudio "char_marcos_awkward_02">>
+<<play_sfx ControladorDeAudio "Marcos_Penoso">>
 Marcos: Dis- disculpa… no quería agarrarte, es que no sabía cómo detenerte.
 Por cómo me habla noto que está muy apenado por la situación.
 {$tn}: Está bien, no pasa nada, igual fue mi culpa por no hablarte.
@@ -452,13 +445,14 @@ Me veo obligada a despegarle mi mano, porque en todo este tiempo me la sigue aga
 Marcos: No, no… entiendo tus razones, seguro tienes cosas más importantes que hacer y yo haciéndote perder el tiempo con tonterías. 
 {$tn}: (Esto es muy raro.)
 {$tn}: No Marcos, no eres una molestia para mí, eres mi pareja de trabajo; pásame tu número de celular.
+<<play_sfx ControladorDeAudio "Marcos_Sorprendido">>
 <<set_sprite ControladordeSprites MNervioso>>
 Marcos: ¿¡TU PAREJA!?
 {$tn}: Sí, Marcos… ¿tu pareja? ¿¿de equipo?? No te hagas ideas equivocadas.
 <<set_sprite ControladordeSprites MApenado>>
-<<play_sfx ControladorDeAudio "char_marcos_surprised_01">>
+<<play_sfx ControladorDeAudio "Marcos_Penoso">>
 Marcos: Perdón, neta perdón, no sé qué estaba pensando. Mi número de cel es xxx xxx xxxx.
-<<play_sfx ControladorDeAudio "ui_phone_notification_01">>
+<<play_sfx ControladorDeAudio "TelNotificacion">>
 {$tn}: Gracias, te mando mensaje en la tarde. Me retiro, bye.
 Marcos: Si, estaré esperando tu mensaje, nos vemos.
 <<anim_trigger ControladordeSprites "seDesaparece">>
@@ -471,25 +465,27 @@ Marcos: Si, estaré esperando tu mensaje, nos vemos.
 title: PrimerEncuentroConSofi
 position: -12,843
 ---
-<<set_cutscene ControladordeEscenas "Escaleras3">>
+<<set_cutscene ControladordeEscenas "EscaleraLado">>
 
 {$tn}: Antes de ir a mi clase, le tengo que contarle a Sofí todo lo que me ha pasado.
 {$tn}: ¡Sofí!
-<<play_sfx ControladorDeAudio "foley_hug_cloth_01">>
+<<play_sfx ControladorDeAudio "Abrazar">>
 Corro a abrazar a mi amiga.
     //Ilustración: Sprite de Sofi feliz. 
-<<play_sfx ControladorDeAudio "char_sofi_general_01">>
+<<play_sfx ControladorDeAudio "Sofi_Divertida">>
 Sofí: ¡{$tn}! Hola perdida, te he extrañado mucho.
 {$tn}: ¿Perdida? Pero si me viste ayer y me mandaste mensaje en la mañana.
-<<play_sfx ControladorDeAudio "char_sofi_playful_01">>
+<<play_sfx ControladorDeAudio "Sofi_Risita">>
 Sofí: Síii, pero siento que han pasado días, meses, años.
 {$tn}: Oye, no me vas a creer lo que me pasó.
-Sofí: No me digas, ¿llegaste otra vez tarde a clase? Un día de estos te van a decir que te vas directo a extraordinario por faltas.
+<<play_sfx ControladorDeAudio "Sofi_Oh">>
+Sofí: ¡No me digas!, ¿llegaste otra vez tarde a clase? Un día de estos te van a decir que te vas directo a extraordinario por faltas.
 {$tn}: O sea, sí llegué tarde, pero no solo eso: choqué con un muchacho de medicina que, aunque fue grosero, yo tuve la culpa; y súmale que tengo que trabajar con un muchacho de mi salón.
-<<play_sfx ControladorDeAudio "char_sofi_funny_01">>
+//Ilustración: Sofi Feliz
+<<play_sfx ControladorDeAudio "Sofi_Curiosa">>
 Por la expresión que me ha lanzado Sofi, puedo intuir que ya me imagina vestida de novia.
 {$tn}: Ni lo pienses Sofí, porque aunque admito que el tipo de medicina es guapo, es muy engreído; y Marcos es muuuy raro.
-<<play_sfx ControladorDeAudio "char_sofi_humph_01">>
+<<play_sfx ControladorDeAudio "Sofi_Hmph">>
 Sofí: Ay {$tn}, eres una hater del amor, necesitas agregarle un poco de emoción a tu vida.
 {$tn}: Para ti es fácil decirlo, no todos somos bellos y carismáticos.
 Sofí: ¡Ay {$tn}!, te lo he dicho miles de veces, eres muy hermosa tanto por dentro como por fuera, si los hombres no notan lo linda que eres, están ciegos y además estúpidos.
@@ -505,11 +501,9 @@ Sofí: Ni pienses que tendrás otra falta; te quiero mucho, bye.
 title: TnVuelveAlSalonCap1
 position: -8,1093
 ---
-<<set_bg ControladordeEscenas "Salon2">>
-    //Escena: salón
+<<set_bg ControladordeEscenas "Aula">>
+
 <<if $afinidadMarcos>=0>>
-    <<set_bg ControladordeEscenas "Salon2">>
-    <<play_sfx ControladorDeAudio "char_marcos_nervous_01">>
     <<set_sprite_visible ControladordeSprites true>>
     <<anim_trigger ControladordeSprites "entraDerecha">>
     <<set_sprite ControladordeSprites MNormal>>
@@ -517,7 +511,9 @@ position: -8,1093
     Por la forma en la que camina, veo que está nervioso, lo que ocasiona que yo me sienta rara.
     No me había percatado de lo alto que es, me saca una cabeza.
     Siento que estoy hablando con Slenderman.
+    <<play_sfx ControladorDeAudio "Marcos_Penoso">>
     Marcos: La miss dice que hay que ir al auditorio porque va a haber una conferencia.
+    <<play_sfx ControladorDeAudio "TN_Suspiro">>
     Suspiro cansada, ya que he subido tres pisos para llegar al salón.
     {$tn}: Gracias por avisarme Marcos, en un momento iré al auditorio.
     Marcos asiente con la cabeza y se retira del salón.
@@ -529,20 +525,25 @@ position: -8,1093
 <<elseif $afinidadMarcos<0>>
     Llego al salón, pero está vacío.
     {$tn}: (¿Me habré equivocado otra vez?)
-    <<play_sfx ControladorDeAudio "ui_phone_notification_01">>
+    <<play_sfx ControladorDeAudio "TelNotificacion">>
     Reviso bien mi horario, pero al abrir el teléfono me percato de la notificación del chat del salón\:
     “CONFERENCIA OBLIGATORIA EN EL AUDITORIO, LA Maestra PONDRÁ ASISTENCIA ALLÁ”
     {$tn}: (No puede ser)
+    <<play_sfx ControladorDeAudio "TN_Suspiro">>
     Suspiro cansada, ya que he subido tres pisos para llegar al salón.
     No tengo ganas de ir, pero faltar a clase no es una opción.
 <<endif>>
 
-<<play_sfx ControladorDeAudio "amb_university_hallway_01">>
-<<set_bg ControladordeEscenas "Escaleras1">>
+<<play_sfx ControladorDeAudio "PasilloAlumnos">>
+<<set_bg ControladordeEscenas "EscaleraLado">>
+<<wait 1>>
+<<set_bg ControladordeEscenas "EscaleraBase">>
+<<wait 1>>
+<<set_bg ControladordeEscenas "EdificioAPuertas">>
 <<wait 1>>
 <<set_bg ControladordeEscenas "Explanada">>
 <<wait 1>>
-<<set_bg ControladordeEscenas "Cafeteria3">>
+<<set_bg ControladordeEscenas "PasilloAlAuditorioFrente">>
 <<wait 1>>
 <<jump PrimerEncuentroValentino>>
 ===
@@ -550,23 +551,22 @@ position: -8,1093
 title: PrimerEncuentroValentino
 position: -15,1357
 ---
-
-<<stop_sfx ControladorDeAudio "amb_university_hallway_01">>
-    //Escena: pasillo, luego centro del campus, pasillo a la cafetería, finalmente pasillo al auditorio.
+<<stop_sfx ControladorDeAudio "PasilloAlumnos">>
 Al llegar al pasillo donde está el auditorio, un olor a café invade mi nariz.
 {$tn}: (Lo único bueno de estas conferencias obligatorias es que a veces regalan café.)
 Felizmente, camino hacia la cafetera para servirme una taza.
-<<play_sfx ControladorDeAudio "foley_coffee_pour_01">>
+<<play_sfx ControladorDeAudio "CafeServir">>
 Está bien caliente, y como no soy muy fan de las quemaduras de tercer grado en mi boca, soplo para que se enfríe. Cuando por fin le doy un sorbo, siento que vuelvo a la vida.
 Estoy tan concentrada en mi café que no me doy cuenta de la persona que iba caminando hacia mí.
 {$tn}: (Esto tiene que ser una broma.)
-<<play_sfx ControladorDeAudio "foley_coffee_spill_01">>
-<<play_sfx ControladorDeAudio "char_tn_injury_01">>
+<<play_sfx ControladorDeAudio "CafeDerramar">>
+<<play_sfx ControladorDeAudio "TN_Gasp">>
 El café cae sobre mi camisa y quedo empapada. El líquido caliente arde sobre mi piel, no puedo evitar hacer una mueca de dolor mientras el vapor se desprende de mi ropa.
 Cuando volteo a ver con quién fue que choqué, mis ojos dan con los de un muchacho totalmente apenado y ruborizado.
 <<set_sprite ControladordeSprites VPreocupado>>
 <<anim_trigger ControladordeSprites "entraDerecha">>
 <<set_sprite_visible ControladordeSprites true>>
+<<play_sfx ControladorDeAudio "Valentino_Woah">>
 ???: Mil disculpas, no te había visto… ¿estás bien?
 ->Decir que no pasa nada
     <<set $valentinoAbrigo=true>>
@@ -579,6 +579,7 @@ title: Valentino_NoPasaNada
 position: -450,1554
 ---
 {$tn}: Sí, está bien, no te preocupes.
+<<play_sfx ControladorDeAudio "TN_Lastimada">>
 Intento contener mi expresión de dolor lo mejor que puedo, pero fallo un poco. Mi voz suena temblorosa, más de lo que quisiera.
 ???: ¡Ay no! ¿Qué hice? Vamos a la enfermería.
 {$tn}: Te digo que está bien, no te preocupes, tengo que ir al auditorio para que me pongan asistencia y tú igual deberías ir.  
@@ -586,6 +587,7 @@ Intento contener mi expresión de dolor lo mejor que puedo, pero fallo un poco. 
 Antes de que me dé cuenta ya está muy cerca mío, me empieza a analizar la cara.
 ???: ¿Me permites?
 No entiendo a que se refiere, pero todo cobra sentido cuando con su pulgar seca una lágrima que sale de mi ojo.
+<<play_sfx ControladorDeAudio "TN_GaspSuave">>
 {$tn}: Pero... qué estás haciendo, ya te dije que no es necesario.
 Retrocedo, totalmente apenada.
 Es lindo, debo admitir, y muy atrevido.
@@ -593,14 +595,12 @@ Es lindo, debo admitir, y muy atrevido.
 <<set_sprite ControladordeSprites VApenado>>
 {$tn}: Su mirada recorre mi cuerpo, me imagino que está examinando los daños que el café ha provocado, hasta que para en mi pecho y aparta rápidamente la mirada, ruborizado.
 No entiendo su expresión, ¿es su primera vez viendo a una chica empapada de café o qué?.
-<<play_sfx ControladorDeAudio "char_tn_gasp_01">>
+<<play_sfx ControladorDeAudio "TN_Gasp">>
 Echo un vistazo al lugar donde antes estaba observando y para mi horror, el café ha transparentado mi camisa y se me ve todo.
 Quiero llorar, mejor me voy antes de que la suerte me siga castigando.
 <<anim_trigger ControladordeSprites "seDesaparece">>
-<<play_sfx ControladorDeAudio "foley_wrist_grab_01">>
-<<play_sfx ControladorDeAudio "foley_jacket_put_on_01">>
+<<play_sfx ControladorDeAudio "TomarMuneca">>
 Doy media vuelta y empiezo a caminar lo más rápido que puedo, pero no voy muy lejos, ya que siento cómo tiran de mi muñeca. Es el mismo chico.
-<<stop_sfx ControladorDeAudio "foley_wrist_grab_01">>
 <<anim_trigger ControladordeSprites "normal">>
 <<set_sprite ControladordeSprites VPreocupado>>
 ???: Déjame acompañarte, por favor.
@@ -608,6 +608,7 @@ Se empieza a quitar el abrigo que trae puesto y me lo da para que me lo ponga.
 {$tn}: De verdad no es necesario.
 ¿No ve que quiero salir de esta situación lo más pronto posible?
 ???: Permíteme
+<<play_sfx ControladorDeAudio "ChaquetaPoner">>
 <<set_cutscene_visible ControladordeEscenas true>>
 <<set_cutscene ControladordeEscenas "ValentinoChaqueta">>
 <<wait 2>>
@@ -631,7 +632,7 @@ Valentino: Valentino, mi nombre es Valentino y búscame cuando quieras. Te doy m
     <<set $tnConoceEdificioValentino=true>>
     <<jump Valentino_DeclinarNumero>>
 ->Dar una excusa
-    <<set $afinidadValentino+=2>>
+    <<set $afinidadValentino+=4>>
     <<set $tnConoceEdificioValentino=true>>
     <<jump Valentino_DarExcusa>>
 ===
@@ -640,13 +641,14 @@ title: Valentino_AceptarNumero
 color: fec8c8
 position: -685,1822
 ---
+//EFECTO POSITIVO
 {$tn}: (Supongo que no está de más)
 {$tn}: Bueno Valentino, mejor te paso mi contacto y ya tú me mandas mensaje.
 Valentino: Claro, espera mi mensaje….
 {$tn}: Me llamo {$tn}.
 Valentino: Muy lindo nombre, te queda muy bien.
 {$tn}: Emm gracias…
-<<play_sfx ControladorDeAudio "emo_romance_sparkle_01">>
+<<play_sfx ControladorDeAudio "Brillo">>
 Intercambiamos números, espero no arrepentirme de esto después.
 {$tn}: Ahora sí, vamos a la enfermería.
 Valentino: Vamos, {$tn}.
@@ -657,8 +659,10 @@ title: Valentino_DeclinarNumero
 color: red
 position: -455,1818
 ---
+//EFECTO NEGATIVO
 {$tn}: (No le voy a dar mi número a un extraño…)
 {$tn}: No gracias, yo te busco; mejor dime en qué edificio te la pasas.
+<<play_sfx ControladorDeAudio "Valentino_Hmph">>
 <<set_sprite ControladordeSprites VPreocupado>>
 Valentino: Insisto, siempre es bueno tener el contacto del otro.
 {$tn}: Así estoy bien, solo es la chaqueta...
@@ -679,11 +683,12 @@ title: Valentino_DarExcusa
 color: ffcccc
 position: -210,1819
 ---
+//EFECTO POSITIVO
 {$tn}: (Ah, no quiero darle mi número a un extraño… ¿pero cómo se lo digo sin ser grosera?)
 {$tn}: Ay… no es necesario, con buscarte está bien.
 Valentino: Insisto, no es mala idea que estemos comunicados para saber sobre nuestras pertenencias.
 {$tn}: Si… no es mala idea… pero es que… ahorita mi whatsapp no funciona, tiene un… bug… ¡Sí! Un bug.
-<<play_sfx ControladorDeAudio "char_valentino_humph_01">>
+<<play_sfx ControladorDeAudio "Valentino_Confundido">>
 <<set_sprite ControladordeSprites VPreocupado>>
 Valentino: ¿Un… bug?
 {$tn}: ¡Ajá!, mi teléfono es taaan chafita que por alguna razón tengo bloqueados a todos mis contactos y no recibe mensajes nuevos.
@@ -701,21 +706,21 @@ Valentino hace una pausa y un ademán con la mano, esperando a que le diga mi no
 title: Valentino_Reclamarle
 position: 338,1584
 ---
+<<play_sfx ControladorDeAudio "TN_Sorprendida">>
 {$tn}: ¡Claro que no estoy bien, me acabas de quemar todo el pecho! Arde mucho…
 Mi voz sale temblorosa, puedo sentir cómo las lágrimas se forman en mis ojos.
 ???: No fue mi intención, de verdad, no llores.
 {$tn}: ¡¿Cómo que no llore?! ¿Alguna vez te han quemado con café hirviendo?
 ???: Um, no, pero sí me he machucado el dedo.
-<<play_sfx ControladorDeAudio "char_tn_doubt_01">>
+<<play_sfx ControladorDeAudio "TN_Confundida">>
 <<wait 3>>
 {$tn}: (Este tipo está p******, neta de qué está hablando).
 {$tn}: No es competencia para ver a quién le va peor.
 ???: Lo sé, solo quería sacarte una sonrisa.
 {$tn}: (No inventes)
 {$tn}: Pues no me sacaste nada, adiós.
-<<play_sfx ControladorDeAudio "foley_wrist_grab_01">>
+<<play_sfx ControladorDeAudio "TomarMuneca">>
 Intento huir pero no voy muy lejos, él agarra mi mano.
-<<stop_sfx ControladorDeAudio "foley_wrist_grab_01">>
 ???: Mi intención no era incomodarte, por favor permite que te acompañe a la enfermería.
 {$tn}: No puedo, tengo que ir a la conferencia y tú también deberías.
 ???: Ahorita lo que menos importa es la conferencia, me interesa que tú estés bien… Déjame llevarte a la enfermería, por favor.
@@ -732,7 +737,7 @@ Intento huir pero no voy muy lejos, él agarra mi mano.
     <<set $tnBano=true>>
     <<jump Valentino_Rechazarlo>>
 ->Ultra rechazarlo
-    <<set $afinidadValentino-=2>>
+    <<set $afinidadValentino-=8>>
     <<jump Valentino_UltraRechazarlo>>
 ===
 
@@ -746,13 +751,14 @@ Estoy muy molesta, se me nota que estoy molesta, pero por alguna razón a este t
 ???: ¡Bien! Pero primero…
 <<set_cutscene_visible ControladordeEscenas true>>
 <<set_cutscene ControladordeEscenas "ValentinoChaqueta">>
+<<play_sfx ControladorDeAudio "ChaquetaPoner">>
 <<wait 2>>
 El muchacho se saca su abrigo y me lo tiende.
 {$tn}: ¿Y eso para qué?
 Me mira confundido, pero sigue insistiendo.
 ???: No puedo dejar que por mi culpa vayas por los pasillos así…
 {$tn}: (¿Cómo que “así”? Una mancha de café tampoco es cosa del otro mund-)
-<<play_sfx ControladorDeAudio "char_tn_gasp_01">>
+<<play_sfx ControladorDeAudio "TN_Gasp">>
 {$tn}: ¡!
 <<set_cutscene_visible ControladordeEscenas false>>
 <<set_sprite ControladordeSprites VApenado>>
@@ -773,54 +779,68 @@ El chico intenta tomar mi brazo, pero lo que él no sabe es que la diferencia en
 ???: ¡Espera..!
 Sigue sin darse por vencido, intenta volver a tomarme del brazo.
 Sin saber muy bien qué estoy haciendo, me echo a correr.
-<<set_bg ControladordeEscenas "Cafeteria1">>
-Cuando creo que ya lo perdí, me detengo en una esquina para recobrar la compostura. Me siento como un siervo el cual se espantó al escuchar el disparo de un cazador. Mi corazón palpita dentro de mi pecho, nunca antes un hombre me había insistido tanto, qué pesado.
+<<set_bg ControladordeEscenas "Explanada">>
+Cuando creo que ya lo perdí, me detengo en una esquina para recobrar la compostura.
+Me siento como un siervo el cual se espantó al escuchar el disparo de un cazador.
+<<play_sfx ControladorDeAudio "TN_Jadeando">>
+Mi corazón palpita dentro de mi pecho, nunca antes un hombre me había insistido tanto, qué pesado.
 Por pura inercia decido voltear, para toparme con el tipo insistente, el cual a lo lejos me está buscando. Al percatarse de mi presencia, el muchacho sale disparado hacia mí.
+<<stop_music ControladorDeAudio "Musica-Normal">>
+<<play_music ControladorDeAudio "Musica-Comedia">>
 ???: ¡VUELVE AMIGA, POR FAVOR! .
 {$tn}: ¿¡Estás loco!? ¡Déjame sola!
-<<play_sfx ControladorDeAudio "foley_running_hallway_01">>
-<<set_bg ControladordeEscenas "Explanada">>
-Corro como si mi vida dependiera de ello, y quién sabe, a lo mejor y sí depende, porque él me está correteando como quién quiere atrapar a una gallina antes de degollarla, interceptándome cuando estoy a punto de huir y tratando de detenerme cuando le quiero hacer una finta yendo alrededor de una de las mesas de afuera.
+<<play_sfx ControladorDeAudio "PasilloCorrer">>
+Corro como si mi vida dependiera de ello, y quién sabe, a lo mejor y sí depende...
+<<set_bg ControladordeEscenas "EdificioAFuera">>
+<<play_sfx ControladorDeAudio "PersecusiónComedia">>
+Él me está correteando como quién quiere atrapar a una gallina antes de degollarla.
+Me intercepta cuando estoy a punto de huir y trata de detenerme cuando le quiero hacer una finta yendo alrededor de una de las mesas de afuera.
 ???: ¡Espera! ¡Espera un momento!
 Esta vez corro lo más lejos que puedo al único lugar seguro de hombres de toda la universidad\: el baño de mujeres.
 
-
-<<set_bg ControladordeEscenas "BanoHombres1">>
+<<set_bg ControladordeEscenas "BanoHombresEspejos">>
 Paso por el umbral de la puerta mientras miro hacia atrás. El tipo aún me seguía, no es posible.
 <<play_sfx ControladorDeAudio "char_crowd_surprised_gasp_01">>
 Ya dentro del baño, algo no cuadra\: en vez de un montón de chicas lavándose las manos o maquillándose frente al espejo, me topo con una bola de hombres, los cuales al verme sueltan un grito del susto. Era definitivo\: estaba en territorio enemigo.
-<<play_sfx ControladorDeAudio "char_tn_gasp_01">>
+<<play_sfx ControladorDeAudio "TN_Gasp">>
 Más que asustada estaba horrorizada, no tanto por el concepto de estar dentro del baño de hombres, sino porque vi en vivo y a todo color cómo es que se usaba un urinal.
 Todos estábamos gritando, y quizás mis gritos eran los más masculinos del lugar.
+<<play_sfx ControladorDeAudio "TN_Gasp">>
 {$tn}: ¡Lo siento! ¡Lo siento mucho!
 Rápidamente me tapo los ojos y salgo corriendo del baño de hombres.
 Dios mío, llévame ya.
+<<play_sfx ControladorDeAudio "Valentino_Risa">>
 Aún a ciegas, siento cómo alguien me toma de los hombros y me jala a un lado. La persona se está riendo, y mucho.
 <<anim_trigger ControladordeSprites "normal">>
 <<set_sprite ControladordeSprites VNormal>>
 Aparto mis manos de mi rostro, para toparme con la cara del muchacho, el cual se estaba partiendo de la risa. Evidentemente lo había visto todo.
 Me suelto de su agarre e intento huir nuevamente, esta vez al baño correcto. Sin embargo, él logra interceptarme antes de que pudiese cumplir mi objetivo.
-<<play_sfx ControladorDeAudio "char_valentino_panting_01">>
+<<stop_music ControladorDeAudio "Musica-Comedia">>
+<<play_music ControladorDeAudio "Musica-Normal">>
+<<play_sfx ControladorDeAudio "char_valentino_Valentino_Jadeando">>
 El chico intenta regular su respiración como puede, está totalmente acalorado de tanto correr y reírse que no puede formular las palabras con coherencia.
-<<play_sfx ControladorDeAudio "char_valentino_tired_breath_01">>
 {$tn}: ¿Pero qué te pasa? ¿Por qué me sigues insistiendo tanto?
 ???: ¿Cómo…? ¿cómo es que…? ¡Jajaj…! Uf… ¿Cómo es que… corres tan rápido…?
 Me quedo callada, creo que sigo en estado de shock.
 ???: ¿Y por qué… entraste al baño de hombres?
+<<play_sfx ControladorDeAudio "Valentino_Risa">>
 El chico no puede evitar echarse a reír nuevamente.
+<<play_sfx ControladorDeAudio "TN_Lastimada">>
 Me muero de la pena, nunca antes había vivido algo así, de verdad ya no sé qué hacer ahora.
 {$tn}: ¡Deja de seguirme!
 ???: ¿No has visto como estás, verdad?
 {$tn}: ¿A qué te refieres?
 <<set_sprite ControladordeSprites VApenado>>
 El chico señala mi pecho sin mirarme.
-<<play_sfx ControladorDeAudio "char_tn_gasp_01">>
+<<play_sfx ControladorDeAudio "TN_Gasp">>
 Volteo a verme la camiseta y no puedo creer lo que veo\: el café que me tiró hace rato hizo que mi camisa se transparentara. He estado corriendo por todo el campus mostrando toda la mercancía.
-Me tapo con rapidez; ahora sí, esto en serio tiene que ser una broma, una de muy mal gusto. ¿Qué he hecho yo para merecer esto? Toda la mañana me han pasado puras desgracias, oficialmente este es el peor día de mi vida.
+Me tapo con rapidez; ahora sí, esto en serio tiene que ser una broma, una de muy mal gusto.
+¿Qué he hecho yo para merecer esto? Toda la mañana me han pasado puras desgracias, oficialmente este es el peor día de mi vida.
 <<set_sprite ControladordeSprites VNormal>>
 ???: ¿Me permites, por favor? 
 Lo miro confundida, pero no digo nada. ¿Ahora qué quiere?
 <<set_cutscene_visible ControladordeEscenas true>>
+<<play_sfx ControladorDeAudio "ChaquetaPoner">>
 <<set_cutscene ControladordeEscenas "ValentinoChaqueta">>
 <<wait 2>>
 Se acerca a mí, y sin dejar de mirarme a los ojos, se quita su abrigo y me lo pone sobre los hombros.
@@ -830,12 +850,14 @@ La cabeza me da vueltas, son demasiadas experiencias y emociones a la vez.
 <<set_cutscene_visible ControladordeEscenas false>>
 ???: ¿Ya me vas a dejar acompañarte a la enfermería?
 {$tn}: (No puedo creerlo)
+<<play_sfx ControladorDeAudio "TN_Confundida">>
 {$tn}: ¿Es en serio? ¿Hicimos medio maratón por todo el campus por eso?
 <<set_sprite ControladordeSprites VPreocupado>>
 ???: Me siento muy apenado por cómo pasaron las cosas, déjame acompañarte, por favor.
 {$tn}: Ya te dije que estoy bien, que no es necesario.
 ???: Insisto, no dejaré de insistir hasta asegurarme de que estés bien.
 Por lo visto no se va a dar por vencido y eso me causa un poco de gracia.
+<<play_sfx ControladorDeAudio "TN_Suspiro">>
 {$tn}: Está bien.
 Digo a regañadientes. ¿Qué más puedo hacer?
 <<set_sprite ControladordeSprites VNormal>>
@@ -846,8 +868,10 @@ No me había percatado que en todo el tiempo en que estuvimos platicando, o buen
 Lo repite despacio, como saboreando un dulce entre la boca.
 Me voltea a ver, pero esta vez con una sonrisa.
 ???: Te queda.
-<<play_sfx ControladorDeAudio "emo_electric_touch_01">>
-Me extiende la mano para estrechar la mía; estoy escéptica, pero aún así acepto. Cuando nuestras palmas rozan siento una descarga eléctrica. Rápidamente quito mi mano y él parece que está aún más divertido por la situación.
+<<play_sfx ControladorDeAudio "Brillo">>
+Me extiende la mano para estrechar la mía; estoy escéptica, pero aún así acepto.
+<<play_sfx ControladorDeAudio "Electricidad">>
+Cuando nuestras palmas rozan siento una descarga eléctrica. Rápidamente quito mi mano y él parece que está aún más divertido por la situación.
 Valentino: Yo soy Valentino. Ahora que finalmente nos presentamos, ¿nos vamos?
 <<jump escenarioA>>
 ===
@@ -855,34 +879,39 @@ Valentino: Yo soy Valentino. Ahora que finalmente nos presentamos, ¿nos vamos?
 title: Valentino_UltraRechazarlo
 position: 564,1829
 ---
+<<play_sfx ControladorDeAudio "TN_ConfundidaSorprendida">>
 {$tn}: ¡Claro que no me vas a ayudar!
+<<play_sfx ControladorDeAudio "TN_Lastimada">>
 El ardor es tanto que algunas lágrimas comienzan a caer por mis mejillas. Intento apartar los restos de café de mi ropa, pero el contacto con la tela solamente empeora la molestia.
 ???: Ay, no…. ¿Qué acabo de hacer?
 {$tn}: (Por este tonto mi día se acabó de arruinar. ¡Ugh! ¡Hombres!)
 ???: ¿Me permites?
 {$tn}: ¿Te permito qué? ¿Tirarme otro café?
 ???: No, por supuesto que no…
-El chico corta la lejanía entre nosotros, acercando sus manos a mi rostro. Con sus pulgares me seca las lágrimas de mis mejillas… ¡Puaj!.
+El chico corta la lejanía entre nosotros, acercando sus manos a mi rostro. Con sus pulgares me seca las lágrimas de mis mejillas…
+<<play_sfx ControladorDeAudio "TN_Puaj">>
+¡Puaj!.
 Aparto sus manos de mi cara con un manotazo, esto de verdad me está incomodando.
 {$tn}: ¿Con qué derecho te atreves a agarrarme el rostro? 
 Mi voz suena más fuerte de lo que quería, pero estoy tan molesta que no le doy importancia.
 ???: Mi intención nunca fue incomodarte, te lo juro. 
 {$tn}: Eso a mí no me importa, ahora si me disculpas tengo una conferencia a la cual asistir, me imagino tú también. 
 ???: Ahorita lo que menos me importa es la conferencia, me importa cómo estás tú.
-<<play_sfx ControladorDeAudio "amb_students_murmuring_01">>
+<<play_sfx ControladorDeAudio "PasilloAlumnos">>
 Para rematar con mi desgracia, un grupo de chismosos se forma a nuestro alrededor.
 {$tn}: Eso no te tiene que importar a ti, así que… ¡déjame ir a mi conferencia!
+<<play_sfx ControladorDeAudio "TomarMuneca">>
 Lo rodeo para al fin marcharme pero no voy muy lejos, ya que él me agarra suavemente de la muñeca, pero rápidamente le aparto mi mano.
 {$tn}: ¿¡QUÉ PARTE DE QUÉ NO QUIERO QUE ME TOQUES NO ENTIENDES!?
 La rabia me gana y termino por gritarle de verdad. Los personas que están presenciando esta escena deben de estar súper entretenidas.
 ???: Es que no puedo dejar que te vayas de esta forma.
+<<play_sfx ControladorDeAudio "TN_Suspiro">>
 {$tn}: (¡Este tipo ya me cansó!)
 {$tn}: ¿A qué estás jugando? ¿Crees que metiéndote en el papelito de caballero se me va a olvidar que me quemaste el pecho?
 ???: No trato de ofenderte ni nada, solo déjame acompañarte a la enfermería.
 {$tn}: ¡QUE NO!
 El chico queda completamente en silencio, parece que por fin se ha dado por vencido.
 {$tn}: ¡Ya déjame ir! ¿Por qué no me dejas? ¿Por un estúpido café? ¿¡Te das cuenta de lo absurda que es la situación!?
-<<play_sfx ControladorDeAudio "char_valentino_annoyed_01">>
 ???: Tienes razón… pero al menos déjame compensarlo.
 {$tn}: ¿Compensarlo?
 Suelto una risa amarga. La frustración se acumula en mi pecho, justo al lado de la mancha de café.
@@ -890,7 +919,9 @@ Suelto una risa amarga. La frustración se acumula en mi pecho, justo al lado de
 ???: No… yo…
 {$tn}: ¡Deja de decir m****** y quítate ya!
 <<set_sprite ControladordeSprites VApenado>>
-Un silencio evidente e incómodo se apodera del lugar. Nuestros testigos comienzan a murmurar, y el tipo se mira totalmente apenado, pero hasta este punto no me podría importar menos cómo se siente.
+Un silencio evidente e incómodo se apodera del lugar.
+Nuestros testigos comienzan a murmurar, y el tipo se mira totalmente apenado, pero hasta este punto no me podría importar menos cómo se siente.
+<<play_sfx ControladorDeAudio "Valentino_Hmph">>
 ???: Entiendo tu molestia, pero no creo merecer que me trates así.
 {$tn}: ¡¿Ahora tú eres la víctima?! ¡Perfecto! Lo que me faltaba… 
 ???: No, no quise decir eso…
@@ -905,10 +936,11 @@ El chico da un paso hacia atrás, parece que finalmente entendió que no quiero 
 Su expresión cambia totalmente, parece que no sabe qué decir. Finalmente, suelta un suspiro pesado.
 ???: Está bien…
 {$tn}: Me doy la vuelta para poder terminar con este horrible encuentro.
+<<play_sfx ControladorDeAudio "TomarMuneca">>
 ???: Oye, espera, por favor, déjame acompañarte. No tienes que perdonarme, pero quiero asegurarme que no te haya pasado nada grav-
 Otra vez me tomó del brazo. Ya no puedo más; el ardor en mi pecho, la impotencia y la frustración se mezclan y forman un cóctel de desesperación.
-<<stop_music ControladorDeAudio "ES_Sunflowers - Megan Wofford">>
-<<play_sfx ControladorDeAudio "foley_face_slap_01">>
+<<stop_music ControladorDeAudio "Musica-Normal">>
+<<play_sfx ControladorDeAudio "Cachetada">>
 <<set_sprite ControladordeSprites VCacheteado>>
 <<anim_trigger ControladordeSprites "seSacude">>
 Actúo tan rápido que ni yo me doy cuenta cuando levanto la mano para darle una cachetada.
@@ -916,10 +948,10 @@ El sonido es tan fuerte que rebota entre las paredes del pasillo y se escucha en
 Todos se quedan en silencio.
 Él, perplejo, se lleva una mano a la mejilla, la cual lentamente se torna roja.
 Por unos momentos, mi rabia y mi desesperación se disipan, brindándome un poco de claridad.
+<<play_sfx ControladorDeAudio "TN_GaspSuave">>
 {$tn}: (Ahora sí se me pasó la mano, qué acabo de hacer…)
 {$tn}: Tú… tú provocaste esto, ¿entiendes? No te atrevas a siquiera pensar en tocarme de nuevo, ni te me acerques, ¿¡entiendes!?
 Tiene la mirada baja, pero puedo ver cómo se le aguadan los ojos. Su voz sale en un susurro, tan bajo que por poco y no lo escucho.
-<<play_sfx ControladorDeAudio "char_valentino_sad_sigh_01">>
 ???: Yo… lo siento
 <<anim_trigger ControladordeSprites "seDesaparece">>
 Ahora sí me voy de verdad. Dejo al muchacho donde está, me imagino estupefacto aún, porque me marcho sin mirar atrás.
@@ -943,12 +975,10 @@ position: -450,2282
 Valentino: {$tn}, de verdad me hubiera gustado conocerte en otras circunstancias.
 <<if $tnBano==false>>
     {$tn}: Créeme, yo también hubiera preferido que no me bañaras en café.
-    <<play_sfx ControladorDeAudio "char_valentino_laugh_warm_01">>
     Valentino suelta una pequeña carcajada.
     Valentino: ¡Jaja! Qué mala, pero bueno, supongo que me lo merezco.
 <<else>>
     {$tn}: Créeme, yo también hubiera preferido que no me bañaras en café ni haber visto todo lo que vi hoy.
-    <<play_sfx ControladorDeAudio "char_valentino_laugh_warm_01">>
     Exagero un ademán de escalofríos. Valentino suelta una carcajada.
     Valentino: Oye, traté de detenerte.
 <<endif>>
@@ -968,7 +998,7 @@ Digo con sarcasmo.
 =>Valentino: Intento serlo. <<if $tnBano==false>>
 =>Valentino: Espero serlo. <<if $tnBano==true>>
 {$tn}: (Al parecer, después de todo, no es tan mala persona como pensé).
-<<set_bg ControladordeEscenas "Enfermeria">>
+<<set_bg ControladordeEscenas "EnfermeriaFuera">>
 Finalmente llegamos a la enfermería y la enfermera me ayuda a revisar la quemadura. Valentino se queda esperando afuera junto con mis cosas.
 Después de unos minutos, salgo y lo encuentro recargado en la pared, mirando su celular.
 Valentino: ¿Cómo estás? ¿Todo bien?
@@ -978,7 +1008,7 @@ Valentino: Me alegra. Entonces, ¿cuándo puedo recuperar mi abrigo?
 Valentino: ¡Oye! Es mi abrigo favorito.
 =>{$tn}: Bueno, mañana te mando mensaje para devolvértela. Y también mi playera. <<if $tnTieneNumeroDeValentino==true>>
 =>{$tn}: Bueno, mañana temprano te lo llevo al primer piso del A. Y también mi playera. <<if ($tnConoceEdificioValentino==true) or ($tnConoceEdificioValentino==false && $tnTieneNumeroDeValentino==false)>>
-<<play_sfx ControladorDeAudio "char_valentino_laugh_long_011">>
+<<play_sfx ControladorDeAudio "Valentino_Risa">>
 Valentino ríe, su risa es contagiosa, empiezo a reír un poco yo también.
 Valentino: Es broma lo del abrigo, además, no es como si fuera mi única prenda de ropa. Aunque debo admitir que te queda bastante bien.
 
@@ -996,7 +1026,7 @@ Lo miro un momento, sin saber muy bien qué responder.
 {$tn}: Supongo que sí. Bueno, ahora sí tengo que irme, tengo una conferencia a la que ya voy bastante tarde.
 Valentino: No te preocupes, nos vemos, {$tn}.
 {$tn}: Adiós, Valentino.
-<<play_sfx ControladorDeAudio "emo_romance_sparkle_01">>
+<<play_sfx ControladorDeAudio "Brillo">>
 Me despido con la mano y comienzo a caminar hacia el auditorio.
 {$tn}: (Definitivamente hoy no está siendo mi día. Primero casi me voy a extraordinario, después terminé discutiendo con un desconocido y ahora un chico me ha bañado en café).
 {$tn}: (Pero bueno, al menos ya tengo una razón para regresar mañana).
@@ -1007,7 +1037,7 @@ Me despido con la mano y comienzo a caminar hacia el auditorio.
 title: escenarioB
 position: 341,2141
 ---
-<<set_bg ControladordeEscenas "Auditorio1">>
+<<set_bg ControladordeEscenas "AuditorioDentro">>
 Cansada de todo me dirijo finalmente al auditorio, ya que si no voy me pondrán falta y no me puedo dar el lujo de ganarme una y menos después de todo lo que me pasó el día de hoy.
 Me dirijo con la Maestra para explicarle mi situación. Tan pronto como me ve, se alarma.
 Maestra: ¿Pero qué te paso {$tn}?
@@ -1015,9 +1045,9 @@ Maestra: ¿Pero qué te paso {$tn}?
 La voz me sale entrecortada sin querer. Demasiadas emociones, supongo.
 Maestra: Claro que no es excusa, vaya al baño a secarse y a la enfermería a que te chequeen. Te pondré asistencia. 
 {$tn}: Muchas gracias miss.
-<<play_sfx ControladorDeAudio "char_tn_gasp_01">>
+<<play_sfx ControladorDeAudio "TN_Suspiro">>
 Con un suspiro de alivio me retiro del auditorio. Al parecer no todo está en mi contra.
-<<set_bg ControladordeEscenas "Auditorio2">>
+<<set_bg ControladordeEscenas "PasilloAlAuditorioLado">>
 Por lo visto, el chico de hace rato y los chismosos de alrededor ya se fueron, pero aun así no es mala idea caminar rápido, qué tal y deciden aparecerse otra vez.
 Sin ninguna otra alternativa, me alejo del auditorio para ir a que me revisen a la enfermería.
 <<jump Capitulo1_Final>>
@@ -1029,11 +1059,11 @@ position: 0,2682
     //Escena: la pantalla se torna negra
 
 <<set_bg_visible ControladordeEscenas false>>
-<<set_bg ControladordeEscenas "Casa">>
-El día avanza muy rápido, por lo que me voy pronto a casa.
+<<set_bg ControladordeEscenas "CasaTNFuera">>
+El día avanza muy rápido, por lo que me voy pronto a CasaTNFuera.
 De regreso, voy pensando en qué es lo que habrá hecho mamá para comer.
 <<set_bg_visible ControladordeEscenas true>>
-Cuando por fin estoy en casa, saludo a mamá.
+Cuando por fin estoy en CasaTNFuera, saludo a mamá.
 Mamá: ¿Qué tal tu día {$tn}, te la pasaste bien?
 {$tn}: Bien mamá, fue un día súuuper tranquilo.
 (VALENTINO LE DIO A {$tn} SU ABRIGO)
@@ -1056,7 +1086,7 @@ Mamá y yo nos empezamos a reír.
 Mi tarde pasa tranquilamente; la comida de mamá es reconfortante, siento cómo mis energías se reponen a poco.
 Cuando termino de comer, ayudo a limpiar los platos. Pienso en todo lo que ha pasado hoy.
 
-<<set_bg ControladordeEscenas "Cuarto">>
+<<set_bg ControladordeEscenas "CuartoTN">>
 Después de prepararme para dormir, reviso mi teléfono.
 <<if $tnTieneNumeroDeMarcos==true>>
     Marcos: Hola {$tn}, soy Marcos
