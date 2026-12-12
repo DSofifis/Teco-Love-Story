@@ -2,11 +2,9 @@
 position: -280,-1103
 ---
 //Nombres
-<<<<<<< HEAD
+
 <<declare $tn="TN">>
-=======
-<<declare $tn="NombreProvicional">>
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
 
 //Eventos
 <<declare $tnTieneNumeroDeMarcos=false>>
@@ -57,11 +55,7 @@ position: 4,-1227
 <<set_bg ControladordeEscenas "CuartoTN">>
 <<play_music ControladorDeAudio "Musica-Sueno">>
 <<set_sprite_visible ControladordeSprites false>>
-<<<<<<< HEAD
 
-
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
 Recuerdo mi primer crush.
 Era el segundo año de la secundaria, un lunes de honores.
 La forma en la que Mati, el de mi salón, recitó las efemérides del mes me conmovió, así que pasé las siguientes semanas observándolo en secreto desde mi asiento.
@@ -106,7 +100,7 @@ position: -1,-870
 <<wait 1.5>>
 Sin importarme la lluvia, subo a mi coche y manejo a toda velocidad, teniendo la esperanza de poder llegar en 5 minutos a la universidad si me apuraba lo suficiente.
 {$tn}:¡Dios, por favor, por favor! ¡Prometo que si esta vez llego a tiempo, seré más puntual!, ¡ya no llegaré tarde, en serio!
-//Minijuego de Estacionar Coche
+<<play_parking_minigame>>
 <<jump LlegandoAUni>>
 ===
 
@@ -233,11 +227,11 @@ color: ffd6f6
 position: 319,-271
 ---
 //EFECTO POSITIVO
-<<<<<<< HEAD
+
 <<setParticulas Feedback Bien>>
 <<particulasEmitir Feedback>>
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
 {$tn}: (¡A ver si así se te quita lo engreído!)
 Invocando a mi actriz de telenovela interior, muevo mi tobillo como si me lo hubiese doblado y hago una mueca de dolor.
 <<play_sfx ControladorDeAudio "TN_LlantoFalso">>
@@ -315,10 +309,10 @@ position: 3,260
     {$tn}: (Si lo vuelvo a ver, le pediré perdón)
 ->No pienso disculparme
     <<set $afinidadAzrael+=2>>
-<<<<<<< HEAD
+
     //INTERACCIÓN POSITIVA
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
     {$tn}: (Bueno, eso le pasa por ser un engreído.)
     {$tn}: (Aunque lo vuelva a ver, haré como que nunca lo había visto.)
 Maestra: {$tn}, tu pareja será Marcos para el trabajo de la próxima semana.
@@ -351,11 +345,11 @@ color: fec8c8
 position: -247,514
 ---
 //EFECTO POSITIVO
-<<<<<<< HEAD
+
 <<setParticulas Feedback Bien>>
 <<particulasEmitir Feedback>>
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
 <<anim_trigger ControladordeSprites "normal">>
 <<set_cutscene_visible ControladordeEscenas true>>
 <<set_cutscene ControladordeEscenas "Desbloqueable_MarcosCap1">>
@@ -665,11 +659,11 @@ color: fec8c8
 position: -685,1822
 ---
 //EFECTO POSITIVO
-<<<<<<< HEAD
+
 <<setParticulas Feedback Bien>>
 <<particulasEmitir Feedback>>
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
 {$tn}: (Supongo que no está de más)
 {$tn}: Bueno Valentino, mejor te paso mi contacto y ya tú me mandas mensaje.
 Valentino: Claro, espera mi mensaje….
@@ -688,11 +682,11 @@ color: red
 position: -455,1818
 ---
 //EFECTO NEGATIVO
-<<<<<<< HEAD
+
 <<setParticulas Feedback Mal>>
 <<particulasEmitir Feedback>>
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
 {$tn}: (No le voy a dar mi número a un extraño…)
 {$tn}: No gracias, yo te busco; mejor dime en qué edificio te la pasas.
 <<play_sfx ControladorDeAudio "Valentino_Hmph">>
@@ -717,11 +711,11 @@ color: ffcccc
 position: -210,1819
 ---
 //EFECTO POSITIVO
-<<<<<<< HEAD
+
 <<setParticulas Feedback Bien>>
 <<particulasEmitir Feedback>>
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
 {$tn}: (Ah, no quiero darle mi número a un extraño… ¿pero cómo se lo digo sin ser grosera?)
 {$tn}: Ay… no es necesario, con buscarte está bien.
 Valentino: Insisto, no es mala idea que estemos comunicados para saber sobre nuestras pertenencias.
@@ -810,11 +804,11 @@ Valentino: Valentino, mi nombre es Valentino. No te preocupes por eso, lo import
 title: Valentino_Rechazarlo
 position: 334,1871
 ---
-<<<<<<< HEAD
+
 <<setParticulas Feedback Bien>>
 <<particulasEmitir Feedback>>
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
 {$tn}: Oye, ya te dije que no, no me insistas más, por favor. 
 <<anim_trigger ControladordeSprites "seDesaparece">>
 Sin mirarlo me doy media vuelta para alejarme de él.
@@ -922,11 +916,11 @@ Valentino: Yo soy Valentino. Ahora que finalmente nos presentamos, ¿nos vamos?
 title: Valentino_UltraRechazarlo
 position: 564,1829
 ---
-<<<<<<< HEAD
+
 <<setParticulas Feedback Mal>>
 <<particulasEmitir Feedback>>
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
+
+
 <<play_sfx ControladorDeAudio "TN_ConfundidaSorprendida">>
 {$tn}: ¡Claro que no me vas a ayudar!
 <<play_sfx ControladorDeAudio "TN_Lastimada">>

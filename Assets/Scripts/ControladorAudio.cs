@@ -15,10 +15,7 @@ public class ControladorAudio : MonoBehaviour
         new Dictionary<string, AudioSource>(StringComparer.OrdinalIgnoreCase);
 
     private AudioSource currentMusicSource;
-<<<<<<< HEAD
     private AudioSource currentAmbienceSource;
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
 
     private void Awake()
     {
@@ -107,7 +104,6 @@ private string GetRelativePath(Transform root, Transform target)
         }
     }
 
-<<<<<<< HEAD
     [YarnCommand("play_ambience")]
     public void PlayAmbience(string ambienceName)
     {
@@ -133,8 +129,6 @@ private string GetRelativePath(Transform root, Transform target)
         currentAmbienceSource = null;
     }
 
-=======
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
     // Reproduce una canción (detiene la canción actual si hay otra sonando):
     // Uso: <<play_music ControladorAudio "TemaPueblo">>
     [YarnCommand("play_music")]
@@ -185,8 +179,4 @@ private string GetRelativePath(Transform root, Transform target)
             currentMusicSource = null;
         }
     }
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e

@@ -251,6 +251,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Partidas_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 684
+        width: 330
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4510d37a9ab3c4d4f87e1a92c8765331
+      internalID: 1473448642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -269,6 +291,7 @@ TextureImporter:
       Partidas_ContenedorCrema: 8561802120724683153
       Partidas_ContenedorOscuro: -2430859665589920330
       Partidas_ContenedorRosa: -9072953050054363179
+      Partidas_SpriteSheet_0: 1473448642
       Partidas_SpriteSheet_6: -2488356113380359040
       Partidas_Teco: 5270513452515859568
       Partidas_Titulo: -1550765148224070381

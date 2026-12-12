@@ -152,9 +152,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 183
-        y: 984
-        width: 42
-        height: 54
+        y: 979
+        width: 80
+        height: 64
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,50 +165,6 @@ TextureImporter:
       bones: []
       spriteID: 56e4b500584fc8150800000000000000
       internalID: 5876340465885466213
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Configuraci\xF3n_SpriteSheet_2"
-      rect:
-        serializedVersion: 2
-        x: 230
-        y: 994
-        width: 16
-        height: 35
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d198c8b3a01501710800000000000000
-      internalID: 1661917366890301725
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Configuraci\xF3n_SpriteSheet_3"
-      rect:
-        serializedVersion: 2
-        x: 239
-        y: 981
-        width: 21
-        height: 59
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce7acda3832557750800000000000000
-      internalID: 6302033655034062828
       vertices: []
       indices: 
       edges: []
@@ -267,7 +223,7 @@ TextureImporter:
         height: 70
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 29, y: 0, z: 31, w: 0}
       customData: 
       outline: []
       physicsShape: []

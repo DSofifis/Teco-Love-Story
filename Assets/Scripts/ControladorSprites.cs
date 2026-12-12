@@ -135,7 +135,6 @@ public class ControladorSprites : MonoBehaviour
             await YarnTask.Delay(System.TimeSpan.FromSeconds(duration));
         }
     }    
-<<<<<<< HEAD
 
     public void CaptureVisualState(out string spriteId, out bool visible)
     {
@@ -152,6 +151,3 @@ public class ControladorSprites : MonoBehaviour
         SetVisible(visible);
     }
 }
-=======
-}
->>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
