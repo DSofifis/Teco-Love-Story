@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: d8470923af6e6f74cb168599ba80b6f4
+=======
+guid: 713ecca7a4253e14cb4f069058e6ad16
+>>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -46,7 +50,11 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
+<<<<<<< HEAD
   spriteMode: 2
+=======
+  spriteMode: 1
+>>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -127,7 +135,11 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< HEAD
     spriteID: 
+=======
+    spriteID: 5e97eb03825dee720800000000000000
+>>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
     internalID: 0
     vertices: []
     indices: 

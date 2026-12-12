@@ -157,6 +157,7 @@ public async YarnTask SetBackgroundAndWait(string backgroundId, float waitSecond
             iamgenRenderer.enabled = visible;
         }
     }
+<<<<<<< HEAD
 
     public void CaptureVisualState(out string backgroundId, out bool backgroundVisible,
         out string cinematicId, out bool cinematicVisible)
@@ -182,3 +183,6 @@ public async YarnTask SetBackgroundAndWait(string backgroundId, float waitSecond
         SetVisibleImagenes(cinematicVisible);
     }
 }
+=======
+}
+>>>>>>> 0a62fdd88084d9973905ffc834a1914fb3d3ce0e
